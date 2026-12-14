@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "tntclient",
+  "version": "${version}",
+  "name": "TNT Client",
+  "description": "Client-side visual / HUD / math helpers for SMP block-TNT PvP.",
+  "authors": ["TNT Client"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.tntclient.TNTClient"] },
+  "mixins": ["tntclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
